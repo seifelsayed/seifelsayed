@@ -14,7 +14,7 @@ Frontend developer focused on clean, responsive interfaces. I build with HTML, C
 - **[What's For Dinner](https://seifelsayed.github.io/What-s-For-Dinner/)**: recipe picker with vanilla JavaScript
 - **[Clarity](https://seifelsayed.github.io/Clarity/)**: landing page for a digital solutions agency
 - **[Mudabbir](https://seifelsayed.github.io/Mudabbir/)**: Arabic RTL personal finance dashboard
-- **[Personal Portfolio](https://seifelsayed.github.io/Personal-Portfolio/)**: my portfolio site
+- **Elite-Homes**: real-estate landing page with properties, agents and FAQ, built with Bootstrap, live at https://seifelsayed.github.io/Elite-Homes/
 
 ### Connect
 
